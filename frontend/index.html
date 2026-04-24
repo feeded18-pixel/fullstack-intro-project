@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITN Conversion Tool</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; line-height: 1.6; }
+        .container { max-width: 500px; margin: auto; border: 1px solid #ccc; padding: 20px; border-radius: 8px; }
+        input { padding: 8px; width: 80%; margin-bottom: 10px; }
+        button { padding: 8px 15px; cursor: pointer; background-color: #007bff; color: white; border: none; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Hexadecimal to Decimal</h1>
+        <p>This tool demonstrates the <b>Client-Server</b> logic from Module 3 by processing data on the client side.</p>
+        <input type="text" id="hexInput" placeholder="Enter Hex (e.g. 1A)">
+        <button onclick="convert()">Convert</button>
+        <p id="result" style="font-weight: bold; color: #007bff;"></p>
+    </div>
+
+    <script>
+        function convert() {
+            const hex = document.getElementById('hexInput').value;
+            const decimal = parseInt(hex, 16);
+            document.getElementById('result').innerText = isNaN(decimal) ? "Invalid Hex" : "Decimal Result: " + decimal;
+        }
+    </script>
+</body>
+</html>
